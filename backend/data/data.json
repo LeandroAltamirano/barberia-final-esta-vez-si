@@ -1,0 +1,112 @@
+{
+  "barberos": [
+    {
+      "id": "b1",
+      "nombre": "Carlos Mendez",
+      "especialidad": "Corte clásico & barba",
+      "foto": "CM"
+    },
+    {
+      "id": "b2",
+      "nombre": "Diego Rojas",
+      "especialidad": "Fade & diseño",
+      "foto": "DR"
+    },
+    {
+      "id": "b3",
+      "nombre": "Matías Sosa",
+      "especialidad": "Corte moderno & color",
+      "foto": "MS"
+    }
+  ],
+  "horarios": {
+    "inicio": "09:00",
+    "fin": "19:00",
+    "duracionTurno": 30,
+    "diasHabiles": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "turnos": [
+    {
+      "id": "307349fd-f7c6-47e9-9c85-7bd3b91a30c4",
+      "tokenCancelacion": "c0b23afc-8bc6-4a4a-a4b9-af5311d13e0b",
+      "barberoId": "b1",
+      "barberoNombre": "Carlos Mendez",
+      "fecha": "2029-07-11",
+      "hora": "10:30",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-03T22:09:26.666Z",
+      "cliente": {
+        "nombre": "valentin tello",
+        "telefono": "2622351203",
+        "email": "tellov410@gmail.com"
+      }
+    },
+    {
+      "id": "07e5c7b3-0b3a-4569-a515-6811b01696a6",
+      "tokenCancelacion": "154ecd69-59be-4cb6-84bc-462083bee3fd",
+      "barberoId": "b2",
+      "barberoNombre": "Diego Rojas",
+      "fecha": "2026-06-25",
+      "hora": "16:00",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-03T22:12:06.332Z",
+      "cliente": {
+        "nombre": "valentin tello",
+        "telefono": "2622351203",
+        "email": "tellov410@gmail.com"
+      }
+    },
+    {
+      "id": "6bb4080b-db88-4498-9a15-a5410b4f7234",
+      "tokenCancelacion": "b2a77928-0aca-4b51-8572-3cf166e13023",
+      "barberoId": "b3",
+      "barberoNombre": "Matías Sosa",
+      "fecha": "2026-06-16",
+      "hora": "16:30",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-08T23:25:02.210Z",
+      "cliente": {
+        "nombre": "Leandro",
+        "telefono": "2622306831",
+        "email": "lemax17alta@gmail.com"
+      }
+    },
+    {
+      "id": "501c425d-bb00-4f25-a899-b882873fd4b9",
+      "tokenCancelacion": "00f7a00d-66ac-4d0c-aff8-d81cc91a70dd",
+      "barberoId": "b2",
+      "barberoNombre": "Diego Rojas",
+      "fecha": "2026-06-19",
+      "hora": "16:30",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-08T23:41:53.590Z",
+      "cliente": {
+        "nombre": "Leandro",
+        "telefono": "2622306831",
+        "email": "lemax17alta@gmail.com"
+      }
+    },
+    {
+      "id": "7776b2e8-c032-4092-b25e-26a22990a119",
+      "tokenCancelacion": "0cc10417-5b3a-4e34-a0c9-8623bfe20ee3",
+      "barberoId": "b2",
+      "barberoNombre": "Diego Rojas",
+      "fecha": "2026-06-24",
+      "hora": "16:00",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-08T23:46:36.499Z",
+      "cliente": {
+        "nombre": "Agustin",
+        "telefono": "56498652186",
+        "email": "agustinbarreira01@gmail.com"
+      }
+    }
+  ]
+}
