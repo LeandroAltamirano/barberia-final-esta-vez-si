@@ -30,8 +30,26 @@ if (fs.existsSync(FRONTEND_DIST)) {
 }
 
 function leerDatos() {
-  const raw = fs.readFileSync(DATA_FILE, 'utf-8');
-  return JSON.parse(raw);
+  try {
+    if (!fs.existsSync(DATA_FILE)) {
+      const dir = path.dirname(DATA_FILE);
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
+      }
+      const initialData = { 
+        barberos: [], 
+        turnos: [], 
+        horarios: { diasHabiles: [1, 2, 3, 4, 5, 6], inicio: "09:00", fin: "20:00", duracionTurno: 30 } 
+      };
+      fs.writeFileSync(DATA_FILE, JSON.stringify(initialData, null, 2), 'utf-8');
+      return initialData;
+    }
+    const raw = fs.readFileSync(DATA_FILE, 'utf-8');
+    return JSON.parse(raw);
+  } catch (error) {
+    console.error('Error al procesar data.json:', error);
+    throw new Error('No se pudo leer la base de datos local.');
+  }
 }
 
 function escribirDatos(datos) {
@@ -125,7 +143,6 @@ function renderReservationEmail(turno) {
             Cancelar turno
           </a>
         </p>
-        <p style="margin: 0; font-size: 12px; color: #666;">Si el botón no funciona, copiá este enlace: ${cancelUrl}</p>
       </div>
     `,
     cancelUrl,

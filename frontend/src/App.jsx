@@ -66,7 +66,6 @@ function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Link className="logo" to="/">
-          <span className="logo-icon">💈</span>
           <div>
             <span className="logo-text">Leandro</span>
             <span className="logo-sub">Barbería & Estética</span>
@@ -74,7 +73,7 @@ function Header() {
         </Link>
         <nav>
           <ul className="nav-links">
-            <li><Link to="/">Reservar</Link></li>
+            <li><Link to="/Reservar">Reservar</Link></li>
             <li><Link to="/cancelar">Cancelar turno</Link></li>
             <li><Link to="/admin">Admin</Link></li>
           </ul>
@@ -260,7 +259,7 @@ function ReservationPage() {
         <Hero
           subtitle="Reserva confirmada"
           title="Tu turno quedó listo"
-          description="Copiá el enlace de cancelación por si necesitás modificarlo más tarde."
+          description="Podés gestionar tu reserva o cancelarla directamente desde aquí."
         />
 
         <section className="card success-card">
@@ -272,24 +271,14 @@ function ReservationPage() {
             <div className="confirm-row"><span>Token</span><span className="mono">{success.tokenCancelacion}</span></div>
           </div>
 
-          <div className="form-group">
-            <label>Link de cancelación</label>
-            <div className="inline-copy">
-              <input readOnly value={cancelLink} />
-              <button
-                className="btn btn-secondary"
-                onClick={async () => {
-                  try {
-                    await navigator.clipboard.writeText(cancelLink)
-                    alert('Link copiado al portapapeles')
-                  } catch {
-                    window.prompt('Copiá este link:', cancelLink)
-                  }
-                }}
-              >
-                Copiar
-              </button>
-            </div>
+          <div style={{ marginTop: '20px', marginBottom: '20px' }}>
+            <Link 
+              to={`/cancelar?token=${success.tokenCancelacion}`} 
+              className="btn btn-danger btn-full"
+              style={{ textDecoration: 'none', display: 'block', textAlign: 'center' }}
+            >
+              Cancelar este turno
+            </Link>
           </div>
 
           <div className="actions-row">
@@ -340,7 +329,7 @@ function ReservationPage() {
 
       <div className={`step-panel ${step === 1 ? 'visible' : ''}`}>
         <section className="card">
-          <h2 className="card-title">✂️ Elegí tu barbero</h2>
+          <h2 className="card-title">Elegí tu barbero</h2>
           {loadingBarbers ? (
             <LoadingBlock text="Cargando barberos..." />
           ) : (
@@ -370,7 +359,7 @@ function ReservationPage() {
 
       <div className={`step-panel ${step === 2 ? 'visible' : ''}`}>
         <section className="card">
-          <h2 className="card-title">📅 Fecha y horario</h2>
+          <h2 className="card-title">Fecha y horario</h2>
           <div className="form-group">
             <label htmlFor="inputFecha">Fecha</label>
             <input
@@ -392,7 +381,7 @@ function ReservationPage() {
             ) : !reservation.fecha ? (
               <p className="no-slots">Seleccioná una fecha para ver horarios disponibles.</p>
             ) : availableMessage ? (
-              <p className="no-slots">ℹ️ {availableMessage}</p>
+              <p className="no-slots">{availableMessage}</p>
             ) : slots.length === 0 ? (
               <p className="no-slots">No hay turnos disponibles para ese día. Probá con otra fecha.</p>
             ) : (
@@ -421,7 +410,7 @@ function ReservationPage() {
 
       <div className={`step-panel ${step === 3 ? 'visible' : ''}`}>
         <section className="card">
-          <h2 className="card-title">🧾 Tus datos</h2>
+          <h2 className="card-title">Tus datos</h2>
           <div className="grid-2">
             <div className="form-group">
               <label htmlFor="inputNombre">Nombre</label>
@@ -474,7 +463,7 @@ function ReservationPage() {
 
       <div className={`step-panel ${step === 4 ? 'visible' : ''}`}>
         <section className="card">
-          <h2 className="card-title">✅ Confirmar reserva</h2>
+          <h2 className="card-title">Confirmar reserva</h2>
           <div className="confirm-box">
             <div className="confirm-row"><span>Barbero</span><span>{reservation.barberoNombre}</span></div>
             <div className="confirm-row"><span>Fecha</span><span>{formatDateShort(reservation.fecha)}</span></div>
@@ -485,7 +474,7 @@ function ReservationPage() {
           </div>
 
           <button className="btn btn-primary btn-full mt-2" disabled={submitting} onClick={confirmReservation}>
-            {submitting ? 'Confirmando...' : '🎉 Confirmar turno'}
+            {submitting ? 'Confirmando...' : 'Confirmar turno'}
           </button>
         </section>
 
@@ -562,7 +551,7 @@ function CancelPage() {
       />
 
       <section className="card narrow-card">
-        <h2 className="card-title">🔑 Código de cancelación</h2>
+        <h2 className="card-title">Código de cancelación</h2>
 
         <div className="form-group">
           <label htmlFor="tokenInput">Token de cancelación</label>
@@ -597,7 +586,7 @@ function CancelPage() {
             </div>
 
             <button className="btn btn-danger btn-full mt-2" onClick={cancelTurn} disabled={canceling}>
-              {canceling ? 'Cancelando...' : '❌ Sí, cancelar mi turno'}
+              {canceling ? 'Cancelando...' : 'Sí, cancelar mi turno'}
             </button>
           </div>
         ) : null}

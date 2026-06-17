@@ -107,6 +107,83 @@
         "telefono": "56498652186",
         "email": "agustinbarreira01@gmail.com"
       }
+    },
+    {
+      "id": "abf46a75-a695-48fe-91f0-a31c44f9db7b",
+      "tokenCancelacion": "f5145bd2-57ec-4cbf-a7ed-65ca8da48aed",
+      "barberoId": "b2",
+      "barberoNombre": "Diego Rojas",
+      "fecha": "2026-06-18",
+      "hora": "16:00",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-17T15:18:07.304Z",
+      "cliente": {
+        "nombre": "Lautaro Cuello",
+        "telefono": "2622296088",
+        "email": "lauti@gmail.com"
+      }
+    },
+    {
+      "id": "059a2596-f7b2-4767-82b9-9c1e06ece694",
+      "tokenCancelacion": "615c881d-f1f1-4def-9c37-84b2bee18ba7",
+      "barberoId": "b1",
+      "barberoNombre": "Carlos Mendez",
+      "fecha": "2026-06-18",
+      "hora": "10:00",
+      "estado": "cancelado",
+      "creadoEn": "2026-06-17T15:18:36.503Z",
+      "cliente": {
+        "nombre": "Agustin Barreira",
+        "telefono": "2622234321",
+        "email": "agustinbarreiroa@gmail.com"
+      },
+      "canceladoEn": "2026-06-17T15:20:32.038Z"
+    },
+    {
+      "id": "dc068a20-155c-41e1-af4f-c09e4f55c4d3",
+      "tokenCancelacion": "9fe7dbf9-aeba-40fc-8660-d83b181f3338",
+      "barberoId": "b3",
+      "barberoNombre": "Matías Sosa",
+      "fecha": "2026-06-18",
+      "hora": "16:00",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-17T15:21:40.391Z",
+      "cliente": {
+        "nombre": "Agustin Barreira",
+        "telefono": "2622532461",
+        "email": "agustinbarreira01@gmail.com"
+      }
+    },
+    {
+      "id": "fd34192e-c795-4a6c-86ad-cfa27815f59c",
+      "tokenCancelacion": "616c0821-590e-4c13-a4cf-eb22db51beee",
+      "barberoId": "b3",
+      "barberoNombre": "Matías Sosa",
+      "fecha": "2026-06-18",
+      "hora": "14:00",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-17T15:22:43.665Z",
+      "cliente": {
+        "nombre": "Agustin Barreira",
+        "telefono": "2622532461",
+        "email": "agustinbarreira01@gmail.com"
+      }
+    },
+    {
+      "id": "0f01666c-2201-4aaa-931e-d6183e1a7e35",
+      "tokenCancelacion": "c36de77a-8ba8-4ce4-ba4f-fc0d5854a4d1",
+      "barberoId": "b2",
+      "barberoNombre": "Diego Rojas",
+      "fecha": "2026-06-19",
+      "hora": "11:00",
+      "estado": "cancelado",
+      "creadoEn": "2026-06-17T15:28:18.960Z",
+      "cliente": {
+        "nombre": "Agustin Barreira",
+        "telefono": "2622532461",
+        "email": "agustinbarreira01@gmail.com"
+      },
+      "canceladoEn": "2026-06-17T15:29:21.805Z"
     }
   ]
 }
